@@ -4,7 +4,6 @@ export function renderNavbar() {
     const navbar = document.getElementById("navbar");
     if (!navbar) return;
 
-    
     if (navbar.dataset.rendered === "true") return;
 
     navbar.innerHTML = `
