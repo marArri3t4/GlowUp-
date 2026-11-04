@@ -1,19 +1,19 @@
-const form = document.getElementById("registroForm");
+const form = document.getElementById("loginForm");
 
 form.addEventListener("submit", (e) => {
     e.preventDefault();
 
-    const nombre = document.getElementById("nombre").value;
-    const apellido = document.getElementById("apellido").value;
-    const email = document.getElementById("email").value;
+    const email = document.getElementById("user").value.trim().toLowerCase();
     const pass = document.getElementById("pass").value;
-    const fecha = document.getElementById("fecha").value;
 
+    const users = JSON.parse(localStorage.getItem("users")) || [];
 
-    if (nombre !== "" && apellido !== "" && email !== "" && pass !== "" && fecha !== "") {
+    const usuarioEncontrado = users.find(u => u.email === email && u.pass === pass);
+
+    if (usuarioEncontrado) {
         localStorage.setItem("logged", "true");
-        window.location.href = "../index.html"; 
+        window.location.href = "../index.html";
     } else {
-        alert("Complete todos los campos");
+        alert("Usuario o contraseña incorrectos");
     }
 });

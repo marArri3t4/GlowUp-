@@ -6,9 +6,9 @@ if (logoutBtn) {
         localStorage.removeItem("logged");
 
         if (window.location.pathname.includes("/pages/")) {
-            window.location.href = "../pages/registro.html";
+            window.location.href = "login.html";
         } else {
-            window.location.href = "./pages/registro.html";
+            window.location.href = "./pages/login.html";
         }
     });
 }

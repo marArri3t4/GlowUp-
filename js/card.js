@@ -10,6 +10,7 @@ export function renderCard(producto, index) {
                 <button class="minus">-</button>
                 <span class="count">1</span>
                 <button class="plus">+</button>
+                <button class="buy">Comprar</button>
             </div>
         </div>
     `;
