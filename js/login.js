@@ -11,7 +11,7 @@ form.addEventListener("submit", (e) => {
     const usuarioEncontrado = users.find(u => u.email === email && u.pass === pass);
 
     if (usuarioEncontrado) {
-        localStorage.setItem("logged", "true");
+        sessionStorage.setItem("usuarioLogueado", JSON.stringify(usuarioEncontrado));
         window.location.href = "../index.html";
     } else {
         alert("Usuario o contraseña incorrectos");

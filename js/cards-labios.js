@@ -2,13 +2,12 @@ import { renderCard } from "./card.js";
 
 const container = document.getElementById("cards");
 
-const labios = [
-    {
-        title: "Gloss Maybelline",
-        desc: "Brillo y suavidad",
-        price: 35000,
-        img: "../img/Gloss.webp"
-    }
-];
+fetch("../data/products.json")
+    .then(response => response.json())
+    .then(products => {
+        const labios = products.filter(producto => producto.categoria === "labios");
 
-container.innerHTML = labios.map((p, i) => renderCard(p, i)).join("");
+        container.innerHTML = labios
+            .map((p, i) => renderCard(p, i, "../img/"))
+            .join("");
+    });

@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "title": "Base Líquida",
+        "desc": "Cobertura suave y natural",
+        "price": 80000,
+        "img": "Base.webp",
+        "categoria": "rostro"
+    },
+    {
+        "id": 2,
+        "title": "Corrector",
+        "desc": "Corrige imperfecciones y ojeras",
+        "price": 45000,
+        "img": "Corrector.webp",
+        "categoria": "rostro"
+    },
+    {
+        "id": 3,
+        "title": "Rubor",
+        "desc": "Aporta color y luminosidad al rostro",
+        "price": 40000,
+        "img": "Rubor.webp",
+        "categoria": "rostro"
+    },
+    {
+        "id": 4,
+        "title": "Máscara de Pestañas",
+        "desc": "Define y da volumen",
+        "price": 30000,
+        "img": "Rimel.webp",
+        "categoria": "ojos"
+    },
+    {
+        "id": 5,
+        "title": "Paleta de Sombras",
+        "desc": "Tonos ideales para diferentes looks",
+        "price": 55000,
+        "img": "Sombras.webp",
+        "categoria": "ojos"
+    },
+    {
+        "id": 6,
+        "title": "Delineador",
+        "desc": "Trazo preciso y color intenso",
+        "price": 28000,
+        "img": "Delineador.webp",
+        "categoria": "ojos"
+    },
+    {
+        "id": 7,
+        "title": "Gloss Maybelline",
+        "desc": "Brillo y suavidad",
+        "price": 35000,
+        "img": "Gloss.webp",
+        "categoria": "labios"
+    },
+    {
+        "id": 8,
+        "title": "Labial",
+        "desc": "Color intenso y acabado suave",
+        "price": 32000,
+        "img": "Labial.webp",
+        "categoria": "labios"
+    },
+    {
+        "id": 9,
+        "title": "Bálsamo Labial",
+        "desc": "Hidratación y cuidado para los labios",
+        "price": 20000,
+        "img": "Balsamo.webp",
+        "categoria": "labios"
+    },
+    {
+        "id": 10,
+        "title": "Brocha Para Blush",
+        "desc": "Brocha de alta calidad",
+        "price": 25000,
+        "img": "Brocha.webp",
+        "categoria": "brochas"
+    },
+    {
+        "id": 11,
+        "title": "Esponja de Maquillaje",
+        "desc": "Ideal para aplicar y difuminar productos",
+        "price": 15000,
+        "img": "Esponja.webp",
+        "categoria": "brochas"
+    },
+    {
+        "id": 12,
+        "title": "Set de Brochas",
+        "desc": "Set de brochas para diferentes aplicaciones",
+        "price": 60000,
+        "img": "SetBrochas.webp",
+        "categoria": "brochas"
+    }
+]

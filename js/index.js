@@ -1,5 +1,9 @@
 import { renderCard } from "./card.js";
-import { products } from "./products.js";
 
 const container = document.getElementById("cards");
-container.innerHTML = products.map((p, i) => renderCard(p, i)).join("");
+
+fetch("./data/products.json")
+    .then(response => response.json())
+    .then(products => {
+        container.innerHTML = products.map((p, i) => renderCard(p, i)).join("");
+    });
