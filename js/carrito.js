@@ -31,6 +31,7 @@ function mostrarCarrito() {
 
     container.innerHTML += `
         <h2>Total: $${total}</h2>
+        <button id="finalizarCompra">Finalizar compra</button>
     `;
 }
 
@@ -45,5 +46,13 @@ container.addEventListener("click", (e) => {
         localStorage.setItem("carrito", JSON.stringify(carrito));
 
         mostrarCarrito();
+    }
+
+    if (e.target.id === "finalizarCompra") {
+        alert("¡Compra realizada con éxito!");
+
+        localStorage.removeItem("carrito");
+
+        window.location.href = "../index.html";
     }
 });
